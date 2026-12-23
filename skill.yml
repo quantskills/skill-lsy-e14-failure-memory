@@ -2,10 +2,11 @@
 metadata:
   organization: QuantSkills
   organization_url: https://github.com/quantskills
-  repository: skill-failure-memory
+  repository: skill-lsy-e14-failure-memory
+  repository_url: https://github.com/quantskills/skill-lsy-e14-failure-memory
   project_type: skill
   collection: research-efficiency
-  license: MIT
+  license: GPL-3.0-only
   status: community-project
   maintainer: pandaAI-homework
 
@@ -37,6 +38,8 @@ runtimes:
   claude-code: { declaration: 开发产物/SKILL.md, invoke: cli }
   codex:       { declaration: SKILL.md, invoke: cli }
   cursor:      { declaration: SKILL.md, invoke: cli }
+  hermes:      { declaration: SKILL.md, invoke: cli }
+  openclaw:    { declaration: SKILL.md, invoke: cli }
 
 known_limitations:
   - 对照实验基于合成假设空间（100 条，seed=42），结论为「记忆机制在可复现抽象任务上的收益」，非真实因子库实证

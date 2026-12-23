@@ -18,7 +18,7 @@
 
 ![tests](https://img.shields.io/badge/offline%20tests-32%20passing-success)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
-![license](https://img.shields.io/badge/license-MIT-green)
+![license](https://img.shields.io/badge/license-GPL--3.0--only-green)
 
 > **Community Project**，仅供量化研究与教育示例，不构成投资建议。实验结论为合成假设空间上的机制验证。
 
@@ -100,4 +100,10 @@ skill-failure-memory/
 
 ## License
 
-[MIT](./LICENSE) · Community Project
+[GPL-3.0-only](./LICENSE) · Community Project
+
+## 许可与维护
+
+本版本整体按 [GPL-3.0-only](LICENSE) 分发。原有 MIT 代码的版权和许可声明见 [NOTICE.md](NOTICE.md)。第三方数据仍遵循来源方的使用条款。QuantSkills 发布维护者为 [abgyjaguo](https://github.com/abgyjaguo)。
+
+Cursor、Claude Code、Codex、Hermes 和 OpenClaw 共用根目录 [SKILL.md](SKILL.md)。请保留完整目录，按 [加载说明](agents/portable-loader.md) 从仓库根目录运行。
