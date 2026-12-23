@@ -2,7 +2,7 @@
 
 ![tests](https://img.shields.io/badge/offline%20tests-32%20passing-success)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
-![license](https://img.shields.io/badge/license-MIT-green)
+![license](https://img.shields.io/badge/license-GPL--3.0--only-green)
 
 > **Community Project** — for quantitative research & education only. Not investment advice.
 
@@ -51,4 +51,10 @@ Abstract "research search" into a reproducible controlled experiment:
 
 ## License
 
-[MIT](./LICENSE) · Community Project
+[GPL-3.0-only](./LICENSE) · Community Project
+
+## License and maintenance
+
+This distribution is licensed under [GPL-3.0-only](LICENSE). See [NOTICE.md](NOTICE.md) for the original MIT terms and attribution. Third-party data remains subject to its source terms. [abgyjaguo](https://github.com/abgyjaguo) maintains the QuantSkills release.
+
+Cursor, Claude Code, Codex, Hermes and OpenClaw share the root [SKILL.md](SKILL.md). Keep the package intact and follow the [loader instructions](agents/portable-loader.md) from the repository root.

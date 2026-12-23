@@ -4,6 +4,17 @@ description: >-
   失败研究记忆：记录失败假设、条件与证据，建立可检索记忆库；在固定任务/预算下
   对照「有记忆 vs 无记忆」的重复率、耗费与新有效发现，并测试误拒有价值变体。
   用于回答「失败研究记忆能否减少重复试错」。
+license: GPL-3.0-only
+quantSkills:
+  organization: QuantSkills
+  organization_url: https://github.com/quantskills
+  repository: skill-lsy-e14-failure-memory
+  repository_url: https://github.com/quantskills/skill-lsy-e14-failure-memory
+  collection: research-efficiency
+  license: GPL-3.0-only
+  maintainer: pandaAI-homework
+  project_type: skill
+  platforms: [claude-code, codex, cursor, hermes, openclaw]
 ---
 
 # skill-failure-memory · 失败研究记忆
@@ -59,3 +70,7 @@ python scripts/validate_build.py    # 校验生产产物
 - 完整限制清单见 `skill.yml` 的 `known_limitations`
 
 > Community Project，未经 QuantSkills 官方审核/认证/背书。仅供量化研究方法与教育示例，不构成投资建议。
+
+## 运行与维护
+
+本项目由 pandaAI-homework 维护，QuantSkills 发布维护者为 abgyjaguo。五种运行环境均从本文件读取任务边界与使用方法。请保留开发产物和生产产物目录，按 [加载说明](agents/portable-loader.md) 操作。数据来源、运行参数与限制见 [项目清单](skill.yml)。仅供研究与教育，使用前需核对数据权限与适用假设，注意样本偏差和模型风险，不构成投资建议。
